@@ -861,3 +861,90 @@ img {
         line-height: 1.6;
     }
 }
+/* TABLET */
+
+@media screen and (max-width: 1024px) {
+    .navbar {
+        padding: 10px 25px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 16px;
+    }
+    .hero {
+        padding: 100px 25px 30px;
+        gap: 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .hero p.subhead {
+        font-size: 23px;
+    }
+
+    .hero-img img {
+        width: 100%;
+    }
+
+    .hero-cards {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .menu-bar {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .menu-items {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .dishes {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 25px;
+    }
+
+    .food-card {
+        width: 100%;
+    }
+
+    .about-section {
+        padding: 50px 30px;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+
+    .about-img img {
+        height: 400px;
+    }
+
+    .reviews-grid {
+        flex-wrap: wrap;
+    }
+
+    .review-cards {
+        width: 45%;
+    }
+    .contact-section {
+        padding: 60px 30px;
+    }
+
+    .contact-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
