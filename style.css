@@ -618,7 +618,7 @@ img {
 @media screen and (max-width: 767px) {
     .navbar {
         padding: 10px 15px;
-        flex-wrap: wrap;
+        flex-wrap: nowrap;
         justify-content: space-between;
     }
     .logo {
