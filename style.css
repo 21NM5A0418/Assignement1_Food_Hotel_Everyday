@@ -647,9 +647,6 @@ img {
         white-space: nowrap;
         scrollbar-width: none;
     }
-    .nav-links::-webkit-scrollbar {
-        display: none;
-    }
     .nav-links a {
         font-size: 11px;
         flex-shrink: 0;
