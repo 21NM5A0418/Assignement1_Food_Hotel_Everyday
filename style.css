@@ -603,11 +603,7 @@ body {
             color: #D4AF37;
         }
 
-
-/* =================================
-   MOBILE RESPONSIVE DESIGN
-================================= */
-
+/* MOBILE SCREEN */
 * {
     box-sizing: border-box;
 }
@@ -621,33 +617,25 @@ html, body {
 img {
     max-width: 100%;
 }
-
-/* MOBILE SCREEN */
 @media screen and (max-width: 767px) {
-
-    /* NAVBAR */
     .navbar {
         width: 100%;
         padding: 8px 10px;
         gap: 8px;
         flex-wrap: nowrap;
     }
-
     .logo {
         padding: 3px;
         gap: 5px;
         flex-shrink: 0;
     }
-
     .logo-icon {
         width: 32px;
         height: 32px;
     }
-
     .logo-text {
         font-size: 9px;
     }
-
     .nav-links {
         display: flex;
         flex: 1;
@@ -659,23 +647,18 @@ img {
         white-space: nowrap;
         scrollbar-width: none;
     }
-
     .nav-links::-webkit-scrollbar {
         display: none;
     }
-
     .nav-links a {
         font-size: 11px;
         flex-shrink: 0;
     }
-
     .cart {
         width: 32px;
         height: 32px;
         flex-shrink: 0;
     }
-
-    /* HERO SECTION */
     .hero {
         width: 100%;
         display: flex;
@@ -684,45 +667,36 @@ img {
         padding: 100px 15px 30px;
         gap: 15px;
     }
-
     .hero-content {
         width: 100%;
         padding: 10px 5px;
         text-align: center;
     }
-
     .hero-content h1 {
         font-size: 32px;
     }
-
     .hero p.subhead {
         font-size: 18px;
     }
-
     .hero p.desc {
         font-size: 14px;
     }
-
     .menu-btn,
     .contact-btn {
         font-size: 13px;
         padding: 11px 15px;
         margin: 8px 3px;
     }
-
     .hero-img {
         width: 100%;
         margin: 10px 0;
         text-align: center;
     }
-
     .hero-img img {
         width: 100%;
         height: 230px;
         object-fit: cover;
     }
-
-    /* HERO CARDS */
     .hero-cards {
         width: 100%;
         display: grid;
@@ -730,39 +704,29 @@ img {
         gap: 12px;
         padding: 15px 0;
     }
-
     .card {
         width: 100%;
         padding: 15px 5px;
     }
-
     .card h3 {
         font-size: 23px;
     }
-
     .card p {
         font-size: 12px;
     }
-
-    /* MENU SECTION */
     .menu-section {
         width: 100%;
         padding: 15px;
     }
-
     .menu-content {
         padding: 10px 5px;
     }
-
     .menu-content h2 {
         font-size: 24px;
     }
-
     .menu-content p {
         font-size: 14px;
     }
-
-    /* SEARCH AND CATEGORY */
     .menu-bar {
         width: 100%;
         display: flex;
@@ -770,17 +734,13 @@ img {
         gap: 12px;
         padding: 12px;
     }
-
     .search-box {
         width: 100%;
     }
-
     .search-box input {
         width: 85%;
         font-size: 13px;
     }
-
-    /* HTML uses id="items" */
     #items {
         width: 100%;
         display: flex;
@@ -790,18 +750,11 @@ img {
         white-space: nowrap;
         scrollbar-width: none;
     }
-
-    #items::-webkit-scrollbar {
-        display: none;
-    }
-
     .cat-btn {
         flex-shrink: 0;
         font-size: 11px;
         padding: 9px 12px;
     }
-
-    /* FOOD CARDS */
     .dishes {
         width: 100%;
         display: grid;
@@ -809,140 +762,108 @@ img {
         gap: 20px;
         padding: 20px 5px;
     }
-
     .food-card {
         width: 100%;
         padding: 12px;
     }
-
     .food-card img {
         width: 100%;
         height: 200px;
         object-fit: cover;
     }
-
     .food-card h3 {
         font-size: 21px;
     }
-
-    /* ABOUT SECTION */
     .about-section {
         width: 100%;
         padding: 40px 15px;
     }
-
     .about-grid {
         display: grid;
         grid-template-columns: 1fr;
         gap: 20px;
     }
-
     .about-img img {
         width: 100%;
         height: 280px;
         object-fit: cover;
     }
-
     .about-grid h2 {
         font-size: 27px;
     }
-
     .about-grid p {
         font-size: 14px;
     }
-
     .about-features {
         grid-template-columns: 1fr 1fr;
         gap: 10px;
     }
-
     .about-cards {
         padding: 12px 8px;
         gap: 8px;
     }
-
     .about-cards h4 {
         font-size: 13px;
     }
-
     .about-cards p {
         font-size: 11px;
     }
-
-    /* REVIEWS */
     .reviews-section {
         width: 100%;
         padding: 35px 15px;
     }
-
     .reviews-section h2 {
         font-size: 25px;
     }
-
     .reviews-section p {
         font-size: 14px;
     }
-
     .reviews-grid {
         display: flex;
         flex-direction: column;
         gap: 15px;
     }
-
     .review-cards {
         width: 100%;
         padding: 20px;
     }
-
-    /* CONTACT */
     .contact-section {
         width: 100%;
         padding: 40px 15px;
     }
-
     .contact-section h2 {
         font-size: 25px;
     }
-
     .contact-section p {
         font-size: 14px;
     }
-
     .contact-grid {
         display: grid;
         grid-template-columns: 1fr;
         gap: 15px;
     }
-
     .contact-card {
         width: 100%;
         padding: 25px 15px;
     }
-
-    /* FOOTER */
     footer {
         width: 100%;
         padding: 35px 15px 15px;
     }
-
     .footer-grid {
         display: grid;
         grid-template-columns: 1fr 1fr;
         gap: 20px;
     }
-
     .footer-grid p {
         font-size: 13px;
     }
-
     .footer-grid h4 {
         font-size: 15px;
     }
-
     .footer-grid ul li a {
         font-size: 13px;
     }
-
     .footer-bottom {
         display: flex;
         flex-direction: column;
@@ -950,11 +871,9 @@ img {
         text-align: center;
         gap: 10px;
     }
-
     .footer-bottom p {
         font-size: 11px;
     }
-
     .footer-links {
         display: flex;
         flex-wrap: wrap;
