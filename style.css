@@ -619,8 +619,9 @@ img {
     .navbar {
         display:flex;
         padding: 10px 15px;
-        flex-wrap: nowrap;
+        flex-wrap:wrap;
         justify-content: space-between;
+        align-items:center;
     }
     .logo {
         padding: 5px;
@@ -633,12 +634,14 @@ img {
         width: 100%;
         display: flex;
         justify-content: center;
-        flex-wrap: wrap;
-        gap: 12px;
+        flex-wrap: nowrap;
+        gap: 15px;
         padding: 12px 0;
+        overflow-x:auto;
     }
     .nav-links a {
         font-size: 14px;
+        flex-shrink:0;
     }
     .cart {
         width: 40px;
