@@ -602,11 +602,7 @@ body {
         .footer-links p:hover {
             color: #D4AF37;
         }
-        /* MOBILE RESPONSIVE */
-
 @media screen and (max-width: 767px) {
-
-    /* NAVBAR */
     .navbar {
         padding: 10px 15px;
         flex-wrap: wrap;
@@ -640,7 +636,6 @@ body {
         height: 40px;
     }
 
-    /* HERO */
     .hero {
         flex-direction: column;
         padding: 140px 15px 30px;
@@ -700,7 +695,6 @@ body {
         font-size: 13px;
     }
 
-    /* MENU */
     .menu-section {
         padding: 15px;
     }
@@ -752,8 +746,6 @@ body {
     .food-card {
         width: 100%;
     }
-
-    /* ABOUT */
     .about-section {
         padding: 40px 20px;
     }
@@ -776,8 +768,6 @@ body {
     .about-features {
         grid-template-columns: 1fr;
     }
-
-    /* REVIEWS */
     .reviews-section {
         padding: 30px 15px;
     }
@@ -798,8 +788,6 @@ body {
     .review-cards {
         width: 100%;
     }
-
-    /* CONTACT */
     .contact-section {
         padding: 40px 20px;
     }
@@ -812,8 +800,6 @@ body {
         grid-template-columns: 1fr;
         gap: 15px;
     }
-
-    /* FOOTER */
     footer {
         padding: 40px 20px 15px;
     }
@@ -837,171 +823,3 @@ body {
     }
 }
 
-
-/* SMALL MOBILE */
-/* 
-@media screen and (max-width: 480px) {
-
-    .navbar {
-        padding: 8px;
-    }
-
-    .nav-links {
-        gap: 9px;
-    }
-
-    .nav-links a {
-        font-size: 12px;
-    }
-
-    .hero-content h1 {
-        font-size: 27px;
-    }
-
-    .hero p.subhead {
-        font-size: 17px;
-    }
-
-    .hero-img img {
-        height: 230px;
-    }
-
-    .hero-cards {
-        gap: 8px;
-    }
-
-    .card h3 {
-        font-size: 22px;
-    }
-
-    .menu-content h2 {
-        font-size: 23px;
-    }
-
-    .cat-btn {
-        font-size: 12px;
-        padding: 8px 10px;
-    }
-
-    .food-card img {
-        height: 190px;
-    }
-
-    .about-grid h2 {
-        font-size: 24px;
-    }
-
-    .reviews-section h2,
-    .contact-section h2 {
-        font-size: 23px;
-    }
-
-    .contact-card {
-        padding: 25px 15px;
-    }
-
-    .footer-bottom p {
-        font-size: 12px;
-        line-height: 1.6;
-    }
-} */
-
-/* TABLET RESPONSIVE */
-
-@media screen and (max-width: 1024px) {
-
-    /* NAVBAR */
-    .navbar {
-        padding: 10px 25px;
-    }
-
-    .nav-links {
-        gap: 15px;
-    }
-
-    .nav-links a {
-        font-size: 16px;
-    }
-
-    /* HERO */
-    .hero {
-        padding: 100px 25px 30px;
-        gap: 20px;
-    }
-
-    .hero-content h1 {
-        font-size: 40px;
-    }
-
-    .hero p.subhead {
-        font-size: 23px;
-    }
-
-    .hero-img img {
-        width: 100%;
-    }
-
-    .hero-cards {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    /* MENU */
-    .menu-bar {
-        flex-wrap: wrap;
-        gap: 20px;
-    }
-
-    .menu-items {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 10px;
-    }
-
-    .dishes {
-        grid-template-columns: repeat(2, 1fr);
-        padding: 25px;
-    }
-
-    .food-card {
-        width: 100%;
-    }
-
-    /* ABOUT */
-    .about-section {
-        padding: 50px 30px;
-    }
-
-    .about-grid {
-        grid-template-columns: 1fr 1fr;
-        gap: 25px;
-    }
-
-    .about-img img {
-        height: 400px;
-    }
-
-    /* REVIEWS */
-    .reviews-grid {
-        flex-wrap: wrap;
-    }
-
-    .review-cards {
-        width: 45%;
-    }
-
-    /* CONTACT */
-    .contact-section {
-        padding: 60px 30px;
-    }
-
-    .contact-grid {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    /* FOOTER */
-    .footer-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
