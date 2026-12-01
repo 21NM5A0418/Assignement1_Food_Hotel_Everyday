@@ -738,7 +738,7 @@ img {
         width: 85%;
         font-size: 13px;
     }
-    .items {
+    #items {
         width: 100%;
         display: flex;
         flex-wrap: nowrap;
