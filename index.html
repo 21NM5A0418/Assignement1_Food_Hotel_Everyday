@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"> 
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">
+            <div class="logo-icon">
+                <i class="fa-solid fa-utensils"></i>
+            </div>
+            <div class="logo-text">
+                <span style=" color: white;">EVERYDAY</span>
+                <span style="color: gold;">COOKING</span>
+            </div>  
+        </div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About Us</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#contact">Contact Us</a>
+        </div>
+        <div class="cart">
+            <i class="fa-solid fa-cart-shopping"></i>
+        </div>
+    </header>
+
+<!-- HOME/HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to <span>Everyday Cooking</span></h1>
+            <p class="subhead">Delicious Food, Fresh Ingredients, Unforgettable Taste.</p>
+            <p class="desc">Experience culinary excellence with our masterfully crafted vegetarian and non-vegetarian
+                dishes, prepared fresh daily in Anakapalle to satisfy your cravings.</p>
+            <a href="#menu" class="menu-btn">Explore Our Menu <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="#contact" class="contact-btn">contact us <i class="fa-solid fa-phone"></i></a>
+        </div>
+        <div class="hero-img">
+            <img src="chiken.jpeg" alt="food image">
+        </div>
+
+       <div class="hero-cards">
+            <div class="card">
+                <h3>100%</h3>
+                <p>Fresh Ingredients</p>
+            </div>
+            <div class="card">
+                <h3>45+</h3>
+                <p>Exquisite Dishes</p>
+            </div>
+            <div class="card">
+                <h3>4.9★</h3>
+                <p>Customer Rating</p>
+            </div>
+            <div class="card">
+                <h3>Daily</h3>
+                <p>Fresh Specials</p>
+            </div>
+        </div>
+    </section>
+
+<!-- MENU SECTION -->
+    <section id="menu" class="menu-section">
+        <div class="menu-content">
+            <span>Discover Our Offerings</span>
+            <h2>Our Complete Menu</h2>
+            <p>Explore authentic dishes extracted from our kitchen. Add items to your cart and place your order
+                instantly!</p>
+        </div>
+        <div class="menu-bar">
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="Search dishes here..">
+            </div>
+            <div class="menu-items" id="items">
+                <button class="cat-btn active">All Items</button>
+                <button class="cat-btn">Soups</button>
+                <button class="cat-btn">Veg Starters</button>
+                <button class="cat-btn">Non-Veg Starters</button>
+                <button class="cat-btn">Curries</button>
+                <button class="cat-btn">Rotis</button>
+            </div>
+        </div>
+        <div class="dishes">
+            <div class="food-card">
+                <img src="Tomato Soup.png" alt="Tomato Soup">
+                <h3>Tomato Soup</h3>
+                <p>Fresh and delicious tomato soup.</p>
+                <span>₹120</span>
+                <button class="dishes-btn">Add to Cart</button>
+            </div>
+
+            <div class="food-card">
+                <img src="paneer tikka.png" alt="Paneer Tikka">
+                <h3>Paneer Tikka</h3>
+                <p>Delicious grilled paneer with spices.</p>
+                <span>₹220</span>
+                <button class="dishes-btn">Add to Cart</button>
+            </div>
+
+            <div class="food-card">
+                <img src="Chicken 65.png" alt="Chicken 65">
+                <h3>Chicken 65</h3>
+                <p>Crispy and spicy chicken starter.</p>
+                <span>₹250</span>
+                <button class="dishes-btn">Add to Cart</button>
+            </div>
+
+            <div class="food-card">
+                <img src="chiken.jpeg" alt="Mushroom 65">
+                <h3>Mushroom 65</h3>
+                <p>Crispy and spicy Mushroom 65.</p>
+                <span>₹250</span>
+                <button class="dishes-btn">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+<!-- ABOUT SECTION -->
+    <section id="about" class="about-section" >
+        <div class="about-grid">
+            <div class="about-img">
+                <img src="Restaurant Interior.png" alt="Everyday Cooking Restaurant Interior">
+            </div>
+            <div>
+                <h3>OUR STORY</h3>
+                <h2>About Everyday Cooking</h2>
+                <br>
+                <p>Welcome to <strong>Everyday Cooking</strong> in Anakapalle, your
+                    ultimate destination for wholesome, mouth-watering delicacies crafted with love and fresh local
+                    ingredients.</p>
+                <br>
+                <p>Whether you are craving warm soup, crispy starters, or rich South Indian and Indian curries paired
+                    with freshly baked rotis, our kitchen is dedicated to serving unforgettable taste in every bite. </p>
+                     
+                <div class="about-features">
+                    <div class="about-cards">
+                        <i class="fa-solid fa-leaf"></i>
+                        <div>
+                            <h4>Fresh Ingredients</h4>
+                            <p>Handpicked farm-fresh vegetables.</p>
+                        </div>
+                    </div>
+                    <div class="about-cards">
+                        <i class="fa-solid fa-utensils"></i>
+                        <div>
+                            <h4>Veg & Non-Veg</h4>
+                            <p>Catering to diverse preferences.</p>
+                        </div>
+                    </div>
+                    <div class="about-cards">
+                        <i class="fa-solid fa-heart"></i>
+                        <div>
+                            <h4>Authentic Taste</h4>
+                            <p>Traditional spice blends.</p>
+                        </div>
+                    </div>
+                    <div class="about-cards">
+                        <i class="fa-solid fa-face-smile"></i>
+                        <div>
+                            <h4>Warm Hospitality</h4>
+                            <p>Dedicated customer service.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- Reviews SECTION -->
+    <section id="reviews" class="reviews-section">
+            <span>Testimonials</span>
+            <h2>What Our Customers Say</h2>
+            <p>Read genuine experiences from our valued patrons in Anakapalle.</p>
+            <div class="reviews-grid">
+                <div class="review-cards">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>Very tasty food! I loved the Butter Chicken and Garlic Naan.</p>
+                    <h4>Rahul Varma</h4>
+                </div>
+
+                <div class="review-cards">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>The food was delicious, and the service was very good.</p>
+                    <h4>Priya Sharma</h4>
+                </div>
+
+                <div class="review-cards">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>Fresh food, great taste, and a wonderful experience!</p>
+                    <h4>Aditya Kumar</h4>
+                </div>
+            </div>
+    </section>
+
+<!-- CONTACT SECTION -->
+    <section id="contact" class="contact-section">
+            <span>Get in Touch</span>
+            <h2>Contact Everyday Cooking</h2>
+            <p>Have questions or want to visit us in Anakapalle? Reach out today!</p>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <h4>Our Location</h4>
+                    <p>Everyday Cooking Restaurant<br>Main Road, Anakapalle<br>Andhra Pradesh, 531031</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fa-solid fa-phone"></i>
+                    <h4>Phone Number +91 7672019596</h4>
+                    <p>chat on whatsapp</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fa-solid fa-envelope"></i>
+                    <h4>Email Address</h4>
+                    <p>contact@everydaycooking.com</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fa-solid fa-clock"></i>
+                    <h4>Opening Hours</h4>
+                    <p>Monday – Sunday: 11:00 AM – 11:00 PM</p>
+                </div>
+            </div>
+    </section>
+    
+<!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fa-solid fa-utensils"></i>
+                    </div>
+                    <div class="logo-text">
+                        <span style=" color: white;">EVERYDAY</span>
+                        <span style="color: gold;">COOKING</span>
+                    </div>  
+                </div>
+                <div>
+                    <p> Delicious Food, Fresh Ingredients, Unforgettable Taste in Anakapalle, AP (531031).</p>
+                </div>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://wa.me/" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>  
+            <div class="footer-nav-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-menu-items">
+                <h4>Menu Categories</h4>
+                <ul>
+                    <li><a href="#menu">Soups (Veg & Non-Veg)</a></li>
+                    <li><a href="#menu">Veg Starters</a></li>
+                    <li><a href="#menu">Non-Veg Starters</a></li>
+                    <li><a href="#menu">Indian Curries</a></li>
+                    <li><a href="#menu">Rotis & Naans</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Stay Updated</h4>
+                <p>Subscribe for special offers and daily dish updates.</p>
+                <form >
+                    <input type="email" required placeholder="Your email address">
+                    <button type="submit" class="subscribe-btn">Subscribe</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Everyday Cooking (Anakapalle, AP 531031). All Rights Reserved.Designed by U.Malathi</p>
+            <div class="footer-links">
+                <p>Privacy Policy</p>
+                <p>Terms of Service</p>
+            </div>
+        </div>
+    </footer>
+    
+</body>
+</html>
