@@ -781,3 +781,70 @@ body {
         gap: 15px;
     }
 }
+/* SMALL MOBILE */
+
+@media screen and (max-width: 480px) {
+
+    .navbar {
+        padding: 8px;
+    }
+
+    .nav-links {
+        gap: 9px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero-content h1 {
+        font-size: 27px;
+    }
+
+    .hero p.subhead {
+        font-size: 17px;
+    }
+
+    .hero-img img {
+        height: 230px;
+    }
+
+    .hero-cards {
+        gap: 8px;
+    }
+
+    .card h3 {
+        font-size: 22px;
+    }
+
+    .menu-content h2 {
+        font-size: 23px;
+    }
+
+    .cat-btn {
+        font-size: 12px;
+        padding: 8px 10px;
+    }
+
+    .food-card img {
+        height: 190px;
+    }
+
+    .about-grid h2 {
+        font-size: 24px;
+    }
+
+    .reviews-section h2,
+    .contact-section h2 {
+        font-size: 23px;
+    }
+
+    .contact-card {
+        padding: 25px 15px;
+    }
+
+    .footer-bottom p {
+        font-size: 12px;
+        line-height: 1.6;
+    }
+}
