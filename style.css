@@ -607,61 +607,37 @@ body {
 * {
     box-sizing: border-box;
 }
-
-html, body {
-    width: 100%;
-    max-width: 100%;
-    overflow-x: hidden;
-}
-
-img {
-    max-width: 100%;
-}
 @media screen and (max-width: 767px) {
     .navbar {
-        width: 100%;
-        padding: 8px 10px;
-        gap: 8px;
-        flex-wrap: nowrap;
-    }
-    .logo {
-        padding: 3px;
-        gap: 5px;
-        flex-shrink: 0;
+        padding: 5px;
     }
     .logo-icon {
-        width: 32px;
-        height: 32px;
+        width: 28px;
+        height: 28px;
+    }
+    .logo-icon i{
+        font-size: 15px;
     }
     .logo-text {
         font-size: 9px;
     }
     .nav-links {
-        display: flex;
-        flex: 1;
-        min-width: 0;
-        flex-wrap: nowrap;
-        gap: 12px;
-        justify-content: flex-start;
-        overflow-x: auto;
-        white-space: nowrap;
-        scrollbar-width: none;
+       gap: 10px;
     }
     .nav-links a {
-        font-size: 11px;
-        flex-shrink: 0;
+        font-size:9px;
     }
     .cart {
-        width: 32px;
-        height: 32px;
-        flex-shrink: 0;
+        width: 28px;
+        height: 28px;
+    }
+    .cart i {
+        font-size: 10px;
     }
     .hero {
-        width: 100%;
         display: flex;
         flex-direction: column;
-        align-items: center;
-        padding: 100px 15px 30px;
+        padding:60px 20px;
         gap: 15px;
     }
     .hero-content {
@@ -692,10 +668,8 @@ img {
     .hero-img img {
         width: 100%;
         height: 230px;
-        object-fit: cover;
     }
     .hero-cards {
-        width: 100%;
         display: grid;
         grid-template-columns: repeat(2, 1fr);
         gap: 12px;
@@ -713,63 +687,74 @@ img {
     }
     .menu-section {
         width: 100%;
-        padding: 15px;
     }
     .menu-content {
         padding: 10px 5px;
     }
+    .menu-content span {
+        font-size: 18px;
+    }
     .menu-content h2 {
-        font-size: 24px;
+        font-size: 26px;
     }
     .menu-content p {
         font-size: 14px;
     }
     .menu-bar {
         width: 100%;
-        display: flex;
-        flex-direction: column;
-        gap: 12px;
+        gap: 10px;
         padding: 12px;
     }
     .search-box {
-        width: 100%;
+        width: 60%;
+        font-size: 12px;
     }
     .search-box input {
         width: 85%;
         font-size: 13px;
     }
-    .items {
+    .menu-items {
         width: 100%;
         display: flex;
-        flex-wrap: nowrap;
         gap: 8px;
         overflow-x: auto;
         white-space: nowrap;
         scrollbar-width: none;
     }
     .cat-btn {
-        flex-shrink: 0;
-        font-size: 11px;
-        padding: 9px 12px;
+        font-size: 10px;
+        padding: 12px 15px;
     }
     .dishes {
         width: 100%;
         display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 20px;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
         padding: 20px 5px;
     }
     .food-card {
         width: 100%;
+        height: 100%;
         padding: 12px;
     }
     .food-card img {
         width: 100%;
         height: 200px;
         object-fit: cover;
+        
     }
     .food-card h3 {
-        font-size: 21px;
+        font-size: 18px;
+    }
+    .food-card p {
+        font-size: 12px;
+    }
+    .food-card span {
+        font-size: 18px;
+    }
+    .dishes-btn {
+        font-size: 13px;
+        padding: 10px 15px;
     }
     .about-section {
         width: 100%;
@@ -879,3 +864,308 @@ img {
     }
 }
 
+
+/* TABLET*/
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+    .navbar {
+        width: 100%;
+        padding: 5px 20px;
+    }
+    .logo {
+        gap: 8px;
+    }
+    .logo-text {
+        font-size: 12px;
+        padding: 10px 10px;
+    }
+    .nav-links {
+        display: flex;
+        flex: 1;
+        justify-content: center;
+        gap: 15px;
+    }
+    .nav-links a {
+        font-size: 16px;
+    }
+    .hero {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        padding: 100px 25px 30px;
+        gap: 20px;
+    }
+    .hero-content {
+        text-align: center;
+        padding: 5px 5px;
+    }
+    .hero-content h1 {
+        font-size: 32px;
+    }
+    .hero p.subhead {
+        font-size: 17px;
+    }
+    .hero p.desc {
+        font-size: 13px;
+    }
+    .hero-img {
+        width: 100%;
+        height: 300px;
+    }
+    .hero-img img {
+        width: 100%;
+        height: 350px;
+        object-fit: cover;
+    }
+    .hero-cards {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 12px;
+        padding: 20px;
+    }
+    .card {
+        width: 100%;
+        padding: 15px 8px;
+    }
+    .card h3 {
+        font-size: 22px;
+    }
+    .card p {
+        font-size: 11px;
+    }
+    .menu-section {
+        width: 100%;
+        padding: 25px 20px;
+    }
+    .menu-content {
+        padding: 15px;
+    }
+    .menu-content h2 {
+        font-size: 28px;
+    }
+    .menu-bar {
+        width: 100%;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 15px;
+    }
+    .items {
+        display: flex;
+    }
+    .cat-btn {
+        font-size: 11px;
+        padding: 9px 12px;
+    }
+    .dishes {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+        padding: 20px 10px;
+    }
+    .food-card {
+        width: 100%;
+        padding: 12px;
+    }
+    .food-card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+    .food-card h3 {
+        font-size: 20px;
+    }
+    .about-section {
+        width: 100%;
+        padding: 50px 25px;
+    }
+    .about-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+        align-items: center;
+    }
+    .about-img {
+        width: 100%;
+        height: 400px;
+    }
+    .about-img img {
+        width: 100%;
+        height: 450px;
+        object-fit: cover;
+    }
+    .about-grid h2 {
+        font-size: 30px;
+    }
+    .about-features {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+    .reviews-section {
+        width: 100%;
+        padding: 45px 25px;
+    }
+    .review-cards:nth-child(3) {
+        grid-column: 1 / -1;
+        width: 50%;
+        justify-self: center;
+    }
+    .reviews-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+    .review-cards {
+        width: 100%;
+        padding: 20px;
+    }
+    .contact-section {
+        width: 100%;
+        padding: 45px 25px;
+    }
+    .contact-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+    .contact-card {
+        width: 100%;
+        padding: 25px 15px;
+    }
+    footer {
+        width: 100%;
+        padding: 50px 25px 20px;
+    }
+    .footer-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+    .footer-col {
+        grid-column: 1 / -1;
+        width: 50%;
+        justify-self: center;
+    }
+    .footer-bottom {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 15px;
+    }
+}
+
+/* DESKTOP */
+@media screen and (min-width: 1024px) {
+    .navbar {
+        width: 100%;
+        padding: 15px 40px;
+        justify-content: space-between;
+    }
+    .nav-links {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+    }
+    .hero {
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 40px;
+        padding: 120px 40px 20px;
+    }
+    .hero-content {
+        width: 100%;
+    }
+    .hero-content h1 {
+        font-size: 48px;
+    }
+    .hero-img {
+        width: 100%;
+        height: 400px;
+    }
+    .hero-img img {
+        width: 100%;
+        height: 450px;
+        object-fit: cover;
+    }
+    .hero-cards {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+        padding: 30px 40px;
+    }
+    .menu-section {
+        width: 100%;
+        padding: 40px;
+    }
+    .menu-bar {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+    }
+    .items {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+    .dishes {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 25px;
+        padding: 30px 20px;
+        width: 100%;
+    }
+    .food-card {
+        width: 100%;
+    }
+    .food-card img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+    }
+    .about-section {
+        width: 100%;
+        padding: 70px 50px;
+    }
+    .about-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+        align-items: center;
+    }
+    .about-features {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+    .reviews-section {
+        width: 100%;
+        padding: 60px 40px;
+    }
+    .reviews-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+    }
+    .contact-section {
+        width: 100%;
+        padding: 60px 40px;
+    }
+    footer {
+        width: 100%;
+        padding: 50px 40px 20px;
+    }
+    .footer-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 25px;
+    }
+    .footer-bottom {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+}
